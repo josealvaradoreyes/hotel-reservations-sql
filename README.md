@@ -98,10 +98,6 @@ After the course, I reviewed the model and fixed these issues:
 
 The original queries for the XML and JSON reports were lost, so I rewrote them to reproduce the output documented in the project report.
 
-## Team
+## Author
 
-- **José Daniel Alvarado Reyes** (team lead): contact entities (phone, email, address), reservations, sample-data script; post-course redesign, analytics and documentation
-- Sebastián Álvarez Blanco: customer, product, service-order, invoice and offer entities
-- Emanuel Trejos Moraga: XML/JSON reports and data dictionary
-
-Course professor: Olman Núñez Peralta.
+José Daniel Alvarado Reyes · Information Systems Engineering, Universidad Internacional de las Américas (Costa Rica).
