@@ -1,0 +1,94 @@
+{
+  "TopClientes": [
+    {
+      "Cedula": 105050505,
+      "Nombre": "Luis",
+      "Apellido1": "Pérez",
+      "Apellido2": "Jiménez",
+      "Total_Facturado": 60000.0,
+      "Reservas": [
+        {
+          "Reservacion": 5,
+          "Fecha_Entrada": "2025-10-01 14:00:00",
+          "Fecha_Salida": "2025-10-05 11:00:00",
+          "Noches": 4,
+          "Habitacion_Id": 5,
+          "Tipo_Habitacion": "Habitación Familiar",
+          "Tarifa_Base": 95000.0
+        }
+      ]
+    },
+    {
+      "Cedula": 102020202,
+      "Nombre": "María",
+      "Apellido1": "González",
+      "Apellido2": "López",
+      "Total_Facturado": 10000.0,
+      "Reservas": [
+        {
+          "Reservacion": 2,
+          "Fecha_Entrada": "2025-08-18 14:00:00",
+          "Fecha_Salida": "2025-08-22 11:00:00",
+          "Noches": 4,
+          "Habitacion_Id": 2,
+          "Tipo_Habitacion": "Habitación Doble",
+          "Tarifa_Base": 50000.0
+        }
+      ]
+    },
+    {
+      "Cedula": 104040404,
+      "Nombre": "Ana",
+      "Apellido1": "Soto",
+      "Apellido2": "Mora",
+      "Total_Facturado": 4900.0,
+      "Reservas": [
+        {
+          "Reservacion": 4,
+          "Fecha_Entrada": "2025-09-15 14:00:00",
+          "Fecha_Salida": "2025-09-18 11:00:00",
+          "Noches": 3,
+          "Habitacion_Id": 4,
+          "Tipo_Habitacion": "Suite Presidencial",
+          "Tarifa_Base": 150000.0
+        }
+      ]
+    },
+    {
+      "Cedula": 103030303,
+      "Nombre": "José",
+      "Apellido1": "Ramírez",
+      "Apellido2": "Vargas",
+      "Total_Facturado": 2700.0,
+      "Reservas": [
+        {
+          "Reservacion": 3,
+          "Fecha_Entrada": "2025-09-05 14:00:00",
+          "Fecha_Salida": "2025-09-10 11:00:00",
+          "Noches": 5,
+          "Habitacion_Id": 3,
+          "Tipo_Habitacion": "Suite Junior",
+          "Tarifa_Base": 80000.0
+        }
+      ]
+    },
+    {
+      "Cedula": 101010101,
+      "Nombre": "Carlos",
+      "Apellido1": "Fernández",
+      "Apellido2": "Rojas",
+      "Total_Facturado": 1950.0,
+      "Reservas": [
+        {
+          "Reservacion": 1,
+          "Fecha_Entrada": "2025-08-15 14:00:00",
+          "Fecha_Salida": "2025-08-20 11:00:00",
+          "Noches": 5,
+          "Habitacion_Id": 1,
+          "Tipo_Habitacion": "Habitación Sencilla",
+          "Tarifa_Base": 35000.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<!-- Salida de 03_reports_sqlserver.sql (REQ08) para @Cedula = 101010101 -->
+<Reporte>
+  <Cliente>
+    <Cedula>101010101</Cedula>
+    <Nombre>Carlos</Nombre>
+    <Apellido1>Fernández</Apellido1>
+    <Apellido2>Rojas</Apellido2>
+    <Fecha_Factura>2025-08-16T15:10:00</Fecha_Factura>
+    <Total_Facturado>1950.00</Total_Facturado>
+    <Detalles_Consumidos>
+      <Detalle>
+        <Producto>Bebidas</Producto>
+        <Cantidad>1</Cantidad>
+        <Precio_Unitario>1950.00</Precio_Unitario>
+        <Sub_Total>1950.00</Sub_Total>
+      </Detalle>
+    </Detalles_Consumidos>
+  </Cliente>
+</Reporte>
