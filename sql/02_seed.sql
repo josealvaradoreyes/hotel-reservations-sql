@@ -90,7 +90,7 @@ INSERT INTO Direccion (Direccion, Otras_Senas, Activo,
   Distrito_Distrito, Distrito_Canton_Canton, Distrito_Canton_Provincia_Provincia,
   Catalogo_Tipo_Direccion, Cliente_Persona_Cedula) VALUES
 ('Av. Central, San José',      'Frente al parque central',    1, 1,1,1, 1,101010101),
-('Residencial Trejos, Escazú', 'Casa color celeste',          1, 2,2,1, 1,102020202),
+('Residencial Los Laureles, Escazú', 'Casa color celeste',          1, 2,2,1, 1,102020202),
 ('Barrio San José, Alajuela',  'Frente al supermercado',      1, 3,3,2, 1,103030303),
 ('Centro de Cartago',          'Contiguo a la iglesia',       1, 4,4,3, 1,104040404),
 ('Heredia Centro',             'Esquina noreste del parque',  1, 5,5,4, 1,105050505);
